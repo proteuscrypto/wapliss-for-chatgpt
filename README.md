@@ -30,6 +30,12 @@
 
 ---
 
+## Wapliss for ChatGPT | Wapliss para ChatGPT
+
+**English:** Connect your own WhatsApp to ChatGPT through Wapliss, a hosted MCP service. Read and summarize chats, and send messages or supported media with your confirmation. Start with a [free Wapliss account](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-chatgpt) and follow the [ChatGPT setup guide](https://wapliss.com/en/chatgpt).
+
+**Español:** Conecta tu propio WhatsApp con ChatGPT usando el servicio MCP alojado de Wapliss. Consulta y resume chats, y envía mensajes o archivos compatibles con tu confirmación. [Crea una cuenta gratuita](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-chatgpt) y sigue la [guía para conectar WhatsApp con ChatGPT](https://wapliss.com/integraciones#chatgpt).
+
 ## What is Wapliss?
 
 [Wapliss](https://wapliss.com/), by [NetDigitalTech LLC](https://netdigitaltech.com/), is a WhatsApp gateway for AI assistants. You
